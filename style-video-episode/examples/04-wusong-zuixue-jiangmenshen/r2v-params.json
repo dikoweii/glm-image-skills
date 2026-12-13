@@ -1,0 +1,25 @@
+{
+ "content": [
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：dz-wusong.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：dz-jiangmenshen.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "text",
+   "text": "<提示词全文见 prompts/video-h3-character-ref.txt>"
+  }
+ ],
+ "resolution": "480p",
+ "duration": 10,
+ "ratio": "3:4"
+}

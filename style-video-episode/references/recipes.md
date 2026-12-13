@@ -72,7 +72,7 @@ def fetch(url, dst, tries=3):
 ## ② R2V 一条成片（minimax/h3）
 
 ```python
-# 关键点（2026-12-07 大话西游两集实测跑通的结构）：
+# 关键点：
 #   - content = N 张关键帧（role=reference_image，顺序即 @ImageN 编号）+ 1 条中文时间轴文本
 #   - 每段时间段末尾挂自己的 @ImageN；引用 token 只认 @ImageN，写 @参考图N 或漏写即废片
 #   - 有对白的镜：action 句末尾写「，说话人语气开口：“台词”」（H3 原生出人声与口型）

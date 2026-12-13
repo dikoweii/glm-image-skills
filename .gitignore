@@ -26,3 +26,9 @@ fight-prompt-director-main/
 
 # ffmpeg 拼接清单
 concat_*.txt
+
+# 外部仓库 / 大体量工作目录 / 临时导出
+fight-video-create-skill-main/
+fight-design-storyboard/
+aaaaa/
+all-task-json.txt

@@ -1,0 +1,53 @@
+{
+ "content": [
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-1.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-2.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-3.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-4.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-5.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "image_url",
+   "image_url": {
+    "url": "<CDN 地址：kf-6.png>"
+   },
+   "role": "reference_image"
+  },
+  {
+   "type": "text",
+   "text": "<提示词全文见 prompts/video-h3.txt>"
+  }
+ ],
+ "resolution": "480p",
+ "duration": 15,
+ "ratio": "3:4"
+}

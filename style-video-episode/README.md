@@ -19,6 +19,10 @@
 
 ★ 标准案例（燕青跳跃射击，2 镜 4 秒 85 积分，用户验收"本次任务非常成功"）：分镜表见 [examples/02-yan-qing-tiao-she/episode.json](examples/02-yan-qing-tiao-she/episode.json)；完整实测账目与全部教训见 [references/sop.md](references/sop.md)。
 
+★ 打斗样片案例（林冲棒打洪教头，高强度 15 秒，用户验收通过）：流程、命令与全部提示词原文见 [examples/03-bangda-hongjiaotou/README.md](examples/03-bangda-hongjiaotou/README.md)；打斗方法见 [references/fight-sample-sop.md](references/fight-sample-sop.md)。
+
+★ 打斗样片案例·人物参考图路线（武松醉打蒋门神，高强度 10 秒大开大合，用户验收通过）：不生成关键帧、视频参考图只放两张人物定妆，动作全由时间轴驱动；流程、命令与全部提示词原文见 [examples/04-wusong-zuixue-jiangmenshen/README.md](examples/04-wusong-zuixue-jiangmenshen/README.md)。
+
 每个镜头都从一个风格锁定的静帧出发：即使运动中略漂，下一镜切进来立刻回到锁定帧。镜头语言（推拉摇移、跟拍、强震）写进每镜的中文时间轴描述，互不干扰。
 
 分镜关键帧（每镜保留完整动作过程）：
